@@ -69,6 +69,24 @@
       "source": "Documentation/User Guide/Assets/Screenshots/02 — Getting Started/Final/02.10_Archived_Projects_page.png",
       "alt": "FramePath's Archived Projects screen on iPhone with an archived project card marked with an Archived badge.",
       "priority": false
+    },
+    {
+      "id": "draw-on-photo-ipad",
+      "source": "Documentation/User Guide/Assets/Screenshots/10 — Storyboarding/Final/10.20_Drawing_sheet_on_iPad_after_Draw_on_Photo_with_the_annotated_frame.png",
+      "alt": "FramePath's drawing sheet on iPad after Draw on Photo: a café location photo with a red frame and arrow sketched over it, and the new annotated frame selected in the frame strip.",
+      "priority": false
+    },
+    {
+      "id": "add-shot-row-iphone",
+      "source": "Documentation/User Guide/Assets/Screenshots/09 — Managing Shots/Final/09.16_The_Add_Shot_row_at_the_end_of_the_shot_list_on_iPhone.png",
+      "alt": "FramePath's shot list on iPhone, ending with a dashed row that reads Add Shot, Scene 1.",
+      "priority": false
+    },
+    {
+      "id": "project-constraints-ipad",
+      "source": "Documentation/User Guide/Assets/Screenshots/11 — AI Shot Generation/Final/11.16_The_Project_Constraints_sheet_on_iPad.png",
+      "alt": "FramePath's Project Constraints sheet on iPad: switches for Dolly, Crane and Drone, and a style note that reads Natural light only.",
+      "priority": false
     }
   ]
 }
